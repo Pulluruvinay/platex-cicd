@@ -2,7 +2,7 @@ name: Deploy Sample App to ECS
 
 on:
   push:
-    branches: [main]
+    branches: [master]
 
 env:
   AWS_REGION: eu-west-1
